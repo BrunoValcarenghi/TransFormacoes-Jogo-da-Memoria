@@ -18,7 +18,8 @@ if (device_mouse_check_button_pressed(0, mb_left)) {
 
 if fliping = 1{
 	
-	scale_x = abs(image_xscale)/3
+	scale_x = i_scale_x * abs(image_xscale)
+	scale_y = i_scale_y * image_yscale
 	
 	if image_xscale = 0 state_img *= -1	
 	
