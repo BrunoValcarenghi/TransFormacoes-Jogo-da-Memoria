@@ -3,7 +3,7 @@
   "%Name":"B3___ARROMANTICO",
   "bboxMode":0,
   "bbox_bottom":945,
-  "bbox_left":0,
+  "bbox_left":2,
   "bbox_right":551,
   "bbox_top":0,
   "collisionKind":1,
